@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel dan Formulir Pendaftaran</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f4f5; /* Light gray background */
+            color: #111827; /* Dark text */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            margin: 0;
+            gap: 40px;
+        }
+
+        h2 {
+            color: #374151;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Table Styles */
+        .table-container {
+            width: 100%;
+            max-width: 1200px;
+            overflow-x: auto; /* Adds scrolling for small screens */
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        td {
+            border: 1px solid #d1d5db; /* Gray border */
+            padding: 12px 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9fafb; /* Slightly off-white for even rows */
+        }
+
+        .kosong {
+            background-color: #e5e7eb; /* Lighter gray for empty cells */
+            color: #6b7280;
+            font-style: italic;
+        }
+
+        /* Form Styles */
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            box-sizing: border-box;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #f9fafb;
+            color: #111827;
+        }
+        
+        input[type="text"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #6b7280;
+            box-shadow: 0 0 0 2px rgba(107, 114, 128, 0.2);
+        }
+
+        .radio-group, .checkbox-group {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .radio-group label, .checkbox-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background-color: #1f2937; /* Dark gray for button */
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #374151; /* Slightly lighter gray on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="table-container">
+        <h2>Dzikri Rabbani</h2>
+        <h2>1237050027</h2>
+        <table>
+            <tbody>
+                <tr>
+                    <td class="kosong">kosong</td>
+                    <td>fatma</td>
+                    <td>desmia</td>
+                    <td>eka</td>
+                    <td>elsa</td>
+                    <td class="kosong" colspan="6">kosong</td>
+                    <td>james</td>
+                    <td>dzikri</td>
+                    <td>alfin</td>
+                </tr>
+                <tr>
+                    <td class="kosong">kosong</td>
+                    <td>acha</td>
+                    <td>nana</td>
+                    <td>dione</td>
+                    <td>aura</td>
+                    <td>annisa</td>
+                    <td class="kosong" colspan="3">kosong</td>
+                    <td>agim</td>
+                    <td>ariq</td>
+                    <td>dwi</td>
+                    <td>revan</td>
+                    <td class="kosong">kosong</td>
+                </tr>
+                <tr>
+                    <td>bob</td>
+                    <td>dhowi</td>
+                    <td>Adit p</td>
+                    <td>argya</td>
+                    <td>dimas</td>
+                    <td>ridwan</td>
+                    <td>aziz</td>
+                    <td>andika</td>
+                    <td>agung</td>
+                    <td>david</td>
+                    <td>brey</td>
+                    <td>aril</td>
+                    <td>aldy</td>
+                    <td>Dafa</td>
+                </tr>
+                <tr>
+                    <td class="kosong">kosong</td>
+                    <td>andi</td>
+                    <td>ridho</td>
+                    <td>adit w</td>
+                    <td>zaki</td>
+                    <td>jordi</td>
+                    <td>daffa</td>
+                    <td>danu</td>
+                    <td class="kosong" colspan="6">kosong</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="form-container">
+        <h2>Formulir Pendaftaran</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Kelamin</label>
+                <div class="radio-group">
+                    <label for="pria">
+                        <input type="radio" id="pria" name="jenis_kelamin" value="pria"> Pria
+                    </label>
+                    <label for="wanita">
+                        <input type="radio" id="wanita" name="jenis_kelamin" value="wanita"> Wanita
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Hobi</label>
+                <div class="checkbox-group">
+                    <label for="membaca">
+                        <input type="checkbox" id="membaca" name="hobi[]" value="membaca"> Membaca
+                    </label>
+                    <label for="olahraga">
+                        <input type="checkbox" id="olahraga" name="hobi[]" value="olahraga"> Olahraga
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="kelas">Kelas</label>
+                <select id="kelas" name="kelas">
+                    <option value="" disabled selected>-- Pilih kelas --</option>
+                    <option value="10">Kelas 10</option>
+                    <option value="11">Kelas 11</option>
+                    <option value="12">Kelas 12</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" placeholder="Tulis pesan di sini..."></textarea>
+            </div>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+
+</body>
+</html>

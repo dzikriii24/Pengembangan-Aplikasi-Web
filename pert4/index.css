@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#nama{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#nim{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 18px;
+    color: blue;
+}
+#kotak{
+    border: 1px solid black;
+    padding: 15px;
+    margin: 20px;
+    background-color: grey;
+}
